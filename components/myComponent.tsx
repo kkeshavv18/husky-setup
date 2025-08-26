@@ -2,7 +2,7 @@ import React from 'react';
 
 const myComponent = () => {
   console.log('hello');
-  return <div>myComponent</div>;
+  return <div>myComponents</div>;
 };
 
 export default myComponent;

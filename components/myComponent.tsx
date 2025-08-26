@@ -1,7 +1,7 @@
 import React from 'react';
 
 const myComponent = () => {
-  console.log('hello world');
+  console.log('hello');
   return <div>myComponent</div>;
 };
 
